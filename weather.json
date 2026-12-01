@@ -1,9 +1,9 @@
 {
-  "temp_c": 4.8,
-  "cloud_pct": 100,
-  "wind_kmh": 12.7,
+  "temp_c": 3.6,
+  "cloud_pct": 97,
+  "wind_kmh": 13.1,
   "snow_now_cm": 0.0,
   "snow_next6h_cm": 0.0,
-  "updated_at": "2026-12-01T02:28:28Z",
+  "updated_at": "2026-12-01T21:25:53Z",
   "location": "Whistler, BC"
 }
